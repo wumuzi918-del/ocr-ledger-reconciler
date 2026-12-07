@@ -1,0 +1,11 @@
+{
+  "name": "ocr-ledger-reconciler",
+  "description": "Deterministic D library for reconciling OCR-extracted healthcare EOB remittance tables and clinical lab panels against ledger checksums in Excel/CSV pipelines.",
+  "authors": ["Koman Jhingree"],
+  "copyright": "Copyright © 2026 Koman Jhingree",
+  "license": "MIT",
+  "homepage": "https://imagetoexcel.io/",
+  "targetType": "library",
+  "sourcePaths": ["source"],
+  "importPaths": ["source"]
+}
